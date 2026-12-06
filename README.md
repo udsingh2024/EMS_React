@@ -1,16 +1,29 @@
-# React + Vite
+# Employee Management System (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A task management dashboard with separate admin and employee views. Admins create tasks and assign them to employees. Employees accept tasks and mark them completed or failed, and the dashboards update the task counts.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Login with admin and employee roles
+- Admin dashboard: create tasks, assign them, see all tasks
+- Employee dashboard: new, accepted, completed and failed task lists with counters
+- Global state with the Context API, data saved in localStorage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+React · Vite · Tailwind CSS · Context API · localStorage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+```bash
+git clone https://github.com/udsingh2024/EMS_React.git
+cd EMS_React
+npm install
+npm run dev
+```
+
+## Author
+
+**Uday Singh** · [Portfolio](https://ud-portfolio-sigma.vercel.app) · [LinkedIn](https://www.linkedin.com/in/uday-singh-dev/)
